@@ -99,6 +99,10 @@ works for the following extensions:
 - [GEOH5](https://mirageoscience-geoh5py.readthedocs-hosted.com/en/v0.8.0/content/geoh5_format/index.html): `.geoh5`
 - [Oxford Instruments NanoAnalysis](https://github.com/oinanoanalysis/h5oina): `.h5oina`
 - [AnnData](https://anndata.readthedocs.io/en/latest/index.html): `.h5ad`
+- [MuData](https://mudata.scverse.org/stable/): `.h5mu`
+- [NWB](https://nwb.org/): `.nwb`
+- [Imaris](https://imaris.oxinst.com/support/imaris-file-format): `.ims`
+- [ISMRMRD](https://ismrmrd.readthedocs.io/en/latest/mrd_files.html): `.mrd`
 
 For other types of files, you can change the extension to one of the supported
 extensions or, if it is widespread,
